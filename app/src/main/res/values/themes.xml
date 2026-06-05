@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WorldCup2026" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Hacer la barra de estado translúcida -->
+        <item name="android:windowTranslucentStatus">true</item>
+        <!-- Que el contenido se ajuste a los bordes seguros (notch) -->
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <!-- Colores personalizados (opcional) -->
+        <item name="colorPrimary">#1A237E</item>
+        <item name="colorPrimaryDark">#0D1642</item>
+        <item name="colorAccent">#FF5722</item>
+    </style>
+</resources>

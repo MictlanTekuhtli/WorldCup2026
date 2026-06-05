@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">World Cup 2026</string>
+    <string name="flag">Bandera del equipo</string>
+    <string name="player_photo">Foto del jugador</string>
+    <string name="no_network">Sin conexión a Internet</string>
+    <string name="error_generic">Error al cargar datos</string>
+    <string name="founded_label">Fundado: %1$d</string>
+    <string name="team_flag">team_flag</string>
+</resources>
